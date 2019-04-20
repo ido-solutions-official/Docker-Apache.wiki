@@ -1,7 +1,5 @@
 # Docker Image 102 : Useful Docker Command
 
-## Useful Docker commands
-
 **#1 : List all Running Container**
 
 on Terminal
