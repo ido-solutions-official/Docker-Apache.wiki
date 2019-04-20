@@ -83,17 +83,15 @@ CONTAINER ID        IMAGE               COMMAND              CREATED            
 
 ```
 
-**Extra#2 : Stop Running Container and Remove them**
+**Extra#2 : Stop Running Container**
 
 on Terminal, using `[CONTAINERID or NAMES]` as input
 ```
 sudo docker stop my-running-app
-sudo docker rm my-running-app
 
 or
 
 sudo docker stop 1cdd87b39ea2
-sudo docker rm 1cdd87b39ea2
 
 ```
  	
