@@ -145,7 +145,7 @@ To restart, using `[CONTAINERID or NAMES]` as input, simply type:
 sudo docker restart my-running-app
 ```
 
-**Extra#4 : Remove Image from Container**
+**Extra#4 : Remove whole Container**
 
 on Terminal, list all container by
 ```
@@ -158,7 +158,14 @@ To remove, using `[CONTAINERID or NAMES]` as input, simply type:
 sudo docker rm my-running-app
 ```
 
-**Extra#5 : Too lazy to build Image, just use `docker pull` to get Image**
+**Extra#5 : List all Image on a computer**
+
+on Terminal, list all Images currently present as
+```
+sudo docker images
+```
+
+**Extra#6 : Too lazy to build Image, just use `docker pull` to get Image**
 
 on Terminal, list all Images currently present as
 ```
@@ -179,15 +186,26 @@ on Termial,
 ```
 sudo docker pull httpd
 ```
-Then type `sudo docker images` again. We would see
+Then type `sudo docker images` again. We would see httpd at the bottom.
 ```
 REPOSITORY          TAG                 IMAGE ID            CREATED             SIZE
 my-apache2          latest              0c6c39a1aa67        About an hour ago   132MB
 httpd               2.4                 d4a07e6ce470        2 weeks ago         132MB
 ```
 
-Then run pulled Image on Container with
+Then build pulled Image on Container with
 
 ```
 sudo docker run -dit --name container-name -p 8080:80 httpd
+```
+
+**Extra#7 : Remove Image on a computer**
+
+on Terminal, list all Images currently present as
+```
+sudo docker images
+```
+To remove Image, Simply Type `sudo docker rmi [REPOSITORY or IMAGE ID]` i.e.
+```
+sudo docker rmi my-apache2
 ```
