@@ -1,10 +1,8 @@
 # Docker Image 102 : Useful Docker Command
 
-# Extra
+## Useful Docker commands
 
-Useful Docker commands
-
-**Extra#1 : List all Running Container**
+**#1 : List all Running Container**
 
 on Terminal
 ```
@@ -18,7 +16,7 @@ CONTAINER ID        IMAGE               COMMAND              CREATED            
 
 ```
 
-**Extra#2 : Stop Running Container**
+**#2 : Stop Running Container**
 
 on Terminal, using `[CONTAINERID or NAMES]` as input
 ```
@@ -68,7 +66,7 @@ sudo service apparmor teardown
 Then We should be able to stop/kill container now.
 ***
 
-**Extra#3 : Restart the Stopped Container**
+**#3 : Restart the Stopped Container**
 
 on Terminal, list all container by
 ```
@@ -80,7 +78,7 @@ To restart, using `[CONTAINERID or NAMES]` as input, simply type:
 sudo docker restart my-running-app
 ```
 
-**Extra#4 : Remove whole Container**
+**#4 : Remove whole Container**
 
 on Terminal, list all container by
 ```
@@ -93,14 +91,14 @@ To remove, using `[CONTAINERID or NAMES]` as input, simply type:
 sudo docker rm my-running-app
 ```
 
-**Extra#5 : List all Image on a computer**
+**#5 : List all Image on a computer**
 
 on Terminal, list all Images currently present as
 ```
 sudo docker images
 ```
 
-**Extra#6 : Too lazy to build Image, just use `docker pull` to get Image**
+**#6 : Too lazy to build Image, just use `docker pull` to get Image**
 
 on Terminal, list all Images currently present as
 ```
@@ -134,7 +132,7 @@ Then build pulled Image on Container with
 sudo docker run -dit --name container-name -p 8080:80 httpd
 ```
 
-**Extra#7 : Remove Image on a computer**
+**#7 : Remove Image on a computer**
 
 on Terminal, list all Images currently present as
 ```
