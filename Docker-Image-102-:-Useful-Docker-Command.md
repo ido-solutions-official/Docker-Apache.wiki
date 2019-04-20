@@ -124,7 +124,7 @@ my-apache2          latest              0c6c39a1aa67        About an hour ago   
 httpd               2.4                 d4a07e6ce470        2 weeks ago         132MB
 ```
 
-Then build pulled Image on Container with
+Then run pulled Image on new Container with
 
 ```
 sudo docker run -dit --name container-name -p 8080:80 httpd
