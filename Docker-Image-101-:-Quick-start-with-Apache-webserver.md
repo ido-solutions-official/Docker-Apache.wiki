@@ -1,7 +1,6 @@
-# Docker Image 101 : Quick start with Apache webserver
-[Credit : Offical Apache Docker page](https://hub.docker.com/_/httpd)
-
 ## Continue from [How to Install Docker](https://github.com/ido-solutions-official/docker/wiki/How-to-Install-Docker)
+
+[Credit : Offical Apache Docker page](https://hub.docker.com/_/httpd)
 
 We are going to install Apache Webserver using Docker. [If you are interested, see more instructions on how to install Apache here.](https://www.digitalocean.com/community/tutorials/how-to-install-the-apache-web-server-on-ubuntu-18-04)
 
