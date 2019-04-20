@@ -1,5 +1,5 @@
 # Docker Image 102 : Useful Docker Command
-
+## Continue from [Docker Image 101 : Quick start with Apache webserver](https://github.com/ido-solutions-official/docker/wiki/Docker-Image-101-:-Quick-start-with-Apache-webserver)
 **#1 : List all Running Container**
 
 on Terminal
@@ -26,7 +26,7 @@ sudo docker stop 1cdd87b39ea2
 
 ```
 ***
-**On Linux(i.e. Ubuntu)** ,please verify that **Apparmour** is protecting our container or not by running
+**On Linux(i.e. Ubuntu)** ,please verify that **Apparmour** is protecting our Container or not by running
 
 on Terminal
 ```
@@ -54,19 +54,19 @@ response
 ...
 ...
 ```
-if it does protect our container like in a response, We must temporary turn it off before stop/kill our container by
+if it does protect our Container like in a response, We must temporary turn it off before stop/kill our Container by
 
 on Terminal
 ```
 sudo systemctl disable apparmor.service --now
 sudo service apparmor teardown
 ```
-Then We should be able to stop/kill container now.
+Then We should be able to stop/kill Container now.
 ***
 
 **#3 : Restart the Stopped Container**
 
-on Terminal, list all container by
+on Terminal, list all Containers by
 ```
 sudo docker ps -a
 ```
@@ -78,7 +78,7 @@ sudo docker restart my-running-app
 
 **#4 : Remove whole Container**
 
-on Terminal, list all container by
+on Terminal, list all containers by
 ```
 sudo docker ps -a
 ```
