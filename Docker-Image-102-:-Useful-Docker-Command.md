@@ -96,13 +96,6 @@ on Terminal, list all Images currently present as
 sudo docker images
 ```
 
-**#6 : Too lazy to build Image, just use `docker pull` to get Image**
-
-on Terminal, list all Images currently present as
-```
-sudo docker images
-```
-
 We would get a response similar to these
 
 ```
@@ -110,7 +103,9 @@ REPOSITORY          TAG                 IMAGE ID            CREATED             
 my-apache2          latest              0c6c39a1aa67        About an hour ago   132MB
 ```
 
-pull Apache Offical Image using these command
+**#6 : Too lazy to build Image, just use `docker pull` to get Image**
+
+Pull Apache Offical Image using these command
 
 on Termial,
 
