@@ -137,7 +137,7 @@ Then We should be able to stop/kill container now.
 
 on Terminal, list all container by
 ```
-sudo docker container ls -all
+sudo docker ps -a
 ```
 
 To restart, using `[CONTAINERID or NAMES]` as input, simply type:
@@ -149,7 +149,7 @@ sudo docker restart my-running-app
 
 on Terminal, list all container by
 ```
-sudo docker container ls -all
+sudo docker ps -a
 ```
 
 To remove, using `[CONTAINERID or NAMES]` as input, simply type:
