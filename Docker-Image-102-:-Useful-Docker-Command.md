@@ -127,7 +127,7 @@ httpd               2.4                 d4a07e6ce470        2 weeks ago         
 Then run pulled Image on new Container with
 
 ```
-sudo docker run -dit --name container-name -p 8080:80 httpd
+sudo docker run -dit --name new-container -p 8080:80 httpd
 ```
 
 **#7 : Remove Image on a computer**
