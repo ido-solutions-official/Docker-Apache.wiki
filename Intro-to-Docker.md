@@ -1,6 +1,6 @@
 # What is Docker ?
 Compared to Virtual Machine(VM), Docker is about Images and Containers
-![Docker vs VM](https://blogs.bmc.com/wp-content/uploads/2018/07/containers-vs-virtual-machines.jpg)
+![Docker vs VM](https://www.docker.com/sites/default/files/d8/2018-11/docker-containerized-and-vm-transparent-bg.png)
 _figure 1 Compare Virtual Machine with Docker Container_
 
 ## Benefit with docker
