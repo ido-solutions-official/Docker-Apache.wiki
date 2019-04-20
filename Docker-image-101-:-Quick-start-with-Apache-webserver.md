@@ -158,6 +158,7 @@ sudo docker container ls -all
 ```
 
 To remove, using `[CONTAINERID or NAMES]` as input, simply type:
+
 ```
 sudo docker rm my-running-app
 ```
