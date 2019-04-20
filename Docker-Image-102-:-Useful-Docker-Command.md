@@ -1,6 +1,6 @@
 # Docker Image 102 : Useful Docker Command
 ## Continue from [Docker Image 101 : Quick start with Apache webserver](https://github.com/ido-solutions-official/docker/wiki/Docker-Image-101-:-Quick-start-with-Apache-webserver)
-**#1 : List all Running Container**
+**#1 : List currently Running Container**
 
 on Terminal
 ```
