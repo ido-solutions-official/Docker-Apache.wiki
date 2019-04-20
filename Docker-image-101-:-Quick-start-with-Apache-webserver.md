@@ -95,7 +95,7 @@ sudo docker stop 1cdd87b39ea2
 
 ```
 ***
-On Linux(i.e. Ubuntu) Please verify that **Apparmour** is protecting our container or not by running
+**On Linux(i.e. Ubuntu)** ,please verify that **Apparmour** is protecting our container or not by running
 
 on Terminal
 ```
