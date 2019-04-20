@@ -1,4 +1,4 @@
-# Docker image 101 : Quick start with Apache webserver
+# Docker Image 101 : Quick start with Apache webserver
 [Credit : Offical Apache Docker page](https://hub.docker.com/_/httpd)
 
 We are going to install Apache Webserver using Docker. [If you are interested, see more instructions on how to install Apache here.](https://www.digitalocean.com/community/tutorials/how-to-install-the-apache-web-server-on-ubuntu-18-04)
@@ -55,7 +55,7 @@ docker
 |_ index.html
 ```
 
-**STEP#5** : Build and run Docker image.
+**STEP#5** : Build and run Docker Image.
 
 on Terminal, in `docker` folder
 ```
@@ -145,8 +145,7 @@ To restart, using `[CONTAINERID or NAMES]` as input, simply type:
 sudo docker restart my-running-app
 ```
 
-
-**Extra#4 : Remove image in Container**
+**Extra#4 : Remove Image from Container**
 
 on Terminal, list all container by
 ```
@@ -157,4 +156,38 @@ To remove, using `[CONTAINERID or NAMES]` as input, simply type:
 
 ```
 sudo docker rm my-running-app
+```
+
+**Extra#5 : Too lazy to build Image, just use `docker pull` to get Image**
+
+on Terminal, list all Images currently present as
+```
+sudo docker images
+```
+
+We would get a response similar to these
+
+```
+REPOSITORY          TAG                 IMAGE ID            CREATED             SIZE
+my-apache2          latest              0c6c39a1aa67        About an hour ago   132MB
+```
+
+pull Apache Offical Image using these command
+
+on Termial,
+
+```
+sudo docker pull httpd
+```
+Then type `sudo docker images` again. We would see
+```
+REPOSITORY          TAG                 IMAGE ID            CREATED             SIZE
+my-apache2          latest              0c6c39a1aa67        About an hour ago   132MB
+httpd               2.4                 d4a07e6ce470        2 weeks ago         132MB
+```
+
+Then run pulled Image on Container with
+
+```
+sudo docker run -dit --name container-name -p 8080:80 httpd
 ```
