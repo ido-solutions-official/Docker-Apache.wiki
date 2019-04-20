@@ -87,4 +87,4 @@ For more examples and ideas, visit:
 
 # Window
 
-NEXT : Docker image 101 : Start with Apache webserver
+NEXT : Docker image 101 : Quick start with Apache webserver
