@@ -2,7 +2,7 @@
 
 [Credit : Offical Apache Docker page](https://hub.docker.com/_/httpd)
 
-We are going to install Apache Webserver using Docker. [If you are interested, see more instructions on how to install Apache here.](https://www.digitalocean.com/community/tutorials/how-to-install-the-apache-web-server-on-ubuntu-18-04)
+We are going to install Apache Webserver using Docker. [If you are interested, see more instructions on how to install Apache without docker here.](https://www.digitalocean.com/community/tutorials/how-to-install-the-apache-web-server-on-ubuntu-18-04)
 
 # What is Apache HTTP Webserver ?
 ![Apache HTTP](https://raw.githubusercontent.com/docker-library/docs/8e367edd887f5fe876890a0ab4d08806527a1571/httpd/logo.png)
