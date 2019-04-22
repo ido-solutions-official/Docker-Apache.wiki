@@ -101,6 +101,7 @@ We would get a response similar to these
 ```
 REPOSITORY          TAG                 IMAGE ID            CREATED             SIZE
 my-apache2          latest              0c6c39a1aa67        About an hour ago   132MB
+httpd               2.4                 d4a07e6ce470        2 weeks ago         132MB
 ```
 
 **#6 : Too lazy to build Image, just use `docker pull` to get Image**
@@ -116,6 +117,7 @@ Then type `sudo docker images` again. We would see httpd at the bottom.
 ```
 REPOSITORY          TAG                 IMAGE ID            CREATED             SIZE
 my-apache2          latest              0c6c39a1aa67        About an hour ago   132MB
+httpd               2.4                 d4a07e6ce470        2 weeks ago         132MB
 httpd               2.4                 d4a07e6ce470        2 weeks ago         132MB
 ```
 
