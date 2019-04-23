@@ -3,6 +3,7 @@
 Since Docker Deamon was hosted on Linux, The fundamental of every Image will be builded from Linux. Two most popular Linux Image were [Alphine](https://hub.docker.com/_/alpine) and [Debian](https://hub.docker.com/_/debian)
 
 **Remark** : From now on, this guide would ommit sudo. Read more on [Docker withour sudo](https://github.com/ido-solutions-official/Docker-Apache/wiki/Appendix-:-Docker-without-sudo)
+
 ## Step1.1 : Start from Linux
 Create project folder with `Dockerfile`
 ```
@@ -30,38 +31,48 @@ Eventually, we would get Image of **Debian 9** running on in Container named **m
 
 Remember, [Docker Container and Image run on Docker Daemon not Local machine](https://github.com/ido-solutions-official/Docker-Apache/wiki/Intro-to-Docker#what-is-inside-docker-)
 
-After building and running Debian Images from above example, we will get;
+After building and running Debian Images from above example, we will get Image;
 ```
+REPOSITORY          TAG                 IMAGE ID            CREATED             SIZE
+deb                 latest              f2f428f70a69        48 seconds ago      117MB
+debian              stretch             2d337f242f07        3 weeks ago         101MB
 ```
-then running in Container `myapp` we will get;
+with Container as following;
 ```
-CONTAINER ID        IMAGE               COMMAND             CREATED             STATUS              PORTS               NAMES
-b3d35ba13261        python              "python"            17 seconds ago      Up 17 seconds                           myapp
+CONTAINER ID        IMAGE               COMMAND             CREATED              STATUS              PORTS               NAMES
+ebfbe48b80d3        deb                 "bash"              About a minute ago   Up About a minute                       myapp
 ```
+
 on Terminal, try running this command
-```
-sudo docker exec -it myapp /bin/bash/
-```
-and we will get access to the Container
 
 ```
-root@b3d35ba13261:/# 
+docker exec -it myapp /bin/bash
 ```
-try checking Python version
+
+and we will gain access to the Container
+
 ```
-root@b3d35ba13261:/# python --version
-Python 3.6.8
+root@ebfbe48b80d3:/#
 ```
-# Where is our Python ?
-It is in `/usr/local/bin`
+
+try checking Linux version
 ```
-root@b3d35ba13261:/usr/local/bin# ls
-2to3		  idle3    pydoc	  python3	    python3.6m-config
-2to3-3.6	  idle3.6  pydoc3	  python3-config    pyvenv
-easy_install	  pip	   pydoc3.6	  python3.6	    pyvenv-3.6
-easy_install-3.6  pip3	   python	  python3.6-config  wheel
-idle		  pip3.6   python-config  python3.6m
-root@b3d35ba13261:/usr/local/bin# 
+root@ebfbe48b80d3:/usr/local# cat /etc/os-release
+PRETTY_NAME="Debian GNU/Linux 9 (stretch)"
+NAME="Debian GNU/Linux"
+VERSION_ID="9"
+VERSION="9 (stretch)"
+ID=debian
+HOME_URL="https://www.debian.org/"
+SUPPORT_URL="https://www.debian.org/support"
+BUG_REPORT_URL="https://bugs.debian.org/"
 ```
+However, our Debian does not contains other packages at all i.e. wget
+```
+root@ebfbe48b80d3:/usr/local/bin# wget
+bash: wget: command not found
+
+```
+We have to manually install other packages by ourselves. Still, we will do it in `Dockerfile` in **Part2**
 
 NEXT : Part2
