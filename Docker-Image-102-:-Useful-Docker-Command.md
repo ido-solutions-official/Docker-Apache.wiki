@@ -88,6 +88,11 @@ To remove, using `[CONTAINERID or NAMES]` as input, simply type:
 ```
 sudo docker rm my-running-app
 ```
+,or remove all Containers
+
+```
+sudo docker rm $(sudo docker ps -a -q)
+```
 
 **#5 : List all Image on a computer**
 
