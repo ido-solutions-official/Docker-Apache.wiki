@@ -76,5 +76,5 @@ Cheers !! Our Python is here.
 To exit Container simply press `Crtl+d` on our keyboard.
 
 
-NEXT : Part 2
+NEXT : [Part2](https://github.com/ido-solutions-official/Docker-Apache/wiki/Advanced-Docker-:-Multi-stage-build-Part%232)
 
