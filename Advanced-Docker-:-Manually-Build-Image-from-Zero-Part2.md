@@ -15,7 +15,8 @@ RUN apt-get update &&\
 ENV LANG en_US.utf8
 
 # install essential pakages
-RUN apt-get install -y -qq --no-install-recommends --fix-missing \
+RUN apt-get update &&\
+    apt-get install -y -qq --no-install-recommends --fix-missing \
 	    wget tk-dev;
 .
 ..
