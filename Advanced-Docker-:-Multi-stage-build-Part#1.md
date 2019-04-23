@@ -43,7 +43,7 @@ _figure 1 : One Docker Architecture. We could see that Containers and Images act
 
 Because Docker Architecture is Server-Client like;
 * Server : DOCKER_HOST = Containers + Images running under Docker Daemon
-* Client : our computer, execute command to connect to Server i.e. docker build, docker run etc.
+* Client : Our computer, execute command to connect to Server i.e. docker build, docker run etc.
 * Registry : Original files from somewhere else. in our case, Python was downloaded from **https://www.python.org**
 
 ## Introducing new command : docker exec
