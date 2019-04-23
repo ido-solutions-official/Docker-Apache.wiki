@@ -144,5 +144,5 @@ sudo docker rmi my-apache2
 ```
 To remove all Image
 ```
-docker rmi $(docker images -a -q)
+sudo docker rmi $(docker images -a -q)
 ```
