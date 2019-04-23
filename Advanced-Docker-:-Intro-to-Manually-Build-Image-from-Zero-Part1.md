@@ -71,7 +71,6 @@ However, our Debian does not contains other packages at all i.e. wget
 ```
 root@ebfbe48b80d3:/usr/local/bin# wget
 bash: wget: command not found
-
 ```
 We have to manually install other packages by ourselves. Still, we will do it in `Dockerfile` in **Part2**
 
