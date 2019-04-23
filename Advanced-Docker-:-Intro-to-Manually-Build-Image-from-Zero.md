@@ -32,4 +32,4 @@ In brief, This Image was builded by installed Linux(Debian), installed some pack
 
 We could use the same procedure to build our unique Image for our App.
 
-NEXT : [Advanced Docker : Intro to Manually Build Image from Zero Part1](https://github.com/ido-solutions-official/Docker-Apache/wiki/Advanced-Docker-:-Manually-Build-Image-from-Zero-Part1d)
+NEXT : [Advanced Docker : Intro to Manually Build Image from Zero Part1](https://github.com/ido-solutions-official/Docker-Apache/wiki/Advanced-Docker-:-Manually-Build-Image-from-Zero-Part1)
