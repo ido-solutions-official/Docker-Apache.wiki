@@ -69,7 +69,7 @@ sudo docker run -dit --name my-running-app -p 8080:80 my-apache2
 **STEP#6** : visit [http://localhost:8080/](http://localhost:8080/) and see Apache Webserver running
 
 # Where is our Apache ?
-With Ubuntu, we could directly visit [http://localhost:8080/](http://localhost:8080/) to see Apache running; However, Apache itself is not on Local Computer due to [Docker Architecture](https://github.com/ido-solutions-official/Docker-Apache/wiki/Intro-to-Docker#what-is-inside-docker-)
+With Ubuntu, we could macigally visit [http://localhost:8080/](http://localhost:8080/) to see Apache running; However, Apache itself is not on Local Computer due to [Docker Architecture](https://github.com/ido-solutions-official/Docker-Apache/wiki/Intro-to-Docker#what-is-inside-docker-)
 
 To access container try running;
 On Terminal,
