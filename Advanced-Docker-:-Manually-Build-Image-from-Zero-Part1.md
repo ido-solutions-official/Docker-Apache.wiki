@@ -1,3 +1,5 @@
+## Continue from : [Intro](https://github.com/ido-solutions-official/Docker-Apache/wiki/Advanced-Docker-:-Intro-to-Manually-Build-Image-from-Zero)
+
 # Part 1 :Let's Build [Debian + Python + Apache] Image
 
 Since Docker Deamon was hosted on Linux, The fundamental of every Image will be builded from Linux. Two most popular Linux Image were [Alphine](https://hub.docker.com/_/alpine) and [Debian](https://hub.docker.com/_/debian)
