@@ -59,7 +59,7 @@ root@b3d35ba13261:/# python --version
 Python 3.6.8
 ```
 # Where is our Python ?
-Usually, Most Image will put installed package file in `/usr/local/` or `/usr/local/bin`
+It is in `/usr/local/bin`
 ```
 root@b3d35ba13261:/usr/local/bin# ls
 2to3		  idle3    pydoc	  python3	    python3.6m-config
