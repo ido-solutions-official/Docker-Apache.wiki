@@ -42,4 +42,4 @@ In brief, This Image's just downloaded Linux(Debian), installed some packages us
 # Key takeaway
 The Other Images would have similar structure. First downloaded Linux, installed some package, then installed rest of the programs. 
 
-To fully avoid compatibility issue, beware that for each Images would use different Linux, e.g. **Alphine or Debian88, as a fundamental. Each Images also start with different architecture or structure. 
+To fully avoid compatibility issue, beware that for each Images would use different Linux, e.g. **Alphine or Debian**, as a fundamental. Each Images also start with different architecture or structure. 
