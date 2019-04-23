@@ -24,7 +24,7 @@ RUN apt-get update &&\
 ```
 **step 2.2** : add Python on our Debian
 
-add the following lines to our `Dockerfiles`
+continue from **step 2.1**, add the following lines to our `Dockerfiles`
 
 ```
 .
