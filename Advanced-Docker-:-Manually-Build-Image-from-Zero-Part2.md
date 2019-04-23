@@ -17,15 +17,15 @@ ENV LANG en_US.utf8
 # install essential pakages
 RUN apt-get update &&\
     apt-get install -y -qq --no-install-recommends --fix-missing \
-	    wget tk-dev;
+	    wget tk-dev gcc make ca-certificates libssl-dev;
 .
 ..
 ...
 ```
+**step 2.2** : add Python on our Debian
 
-**step 2.2** : get Python from [www.python.org/](www.python.org/)
+add the following lines to our `Dockerfiles`
 
-edit our `Dockerfile` as following;
 ```
 .
 ..
@@ -33,10 +33,10 @@ edit our `Dockerfile` as following;
 ENV PYTHON_VERSION 3.6.8
 RUN set -ex \
         mkdir -p /tmp &&\
-        wget -O /tmp/python.tar.gz "https://www.python.org/ftp/python/${PYTHON_VERSION%%[a-z]*}/Python-$PYTHON_VERSION.tar.gz" &&\
-        tar -xJC /tmp --strip-components=1 -f python.tar.gz &&\
+        wget -O /tmp/python.tar.gz "https://www.python.org/ftp/python/${PYTHON_VERSION%%[a-z]*}/Python-$PYTHON_VERSION.tgz" &&\
+        tar -zxvf /tmp/python.tar.gz &&\
         rm /tmp/python.tar.gz &&\
-        cd /tmp &&\
+        cd Python-$PYTHON_VERSION &&\
         gnuArch="$(dpkg-architecture --query DEB_BUILD_GNU_TYPE)" &&\
         ./configure \
 		--build="$gnuArch" \
@@ -49,21 +49,23 @@ RUN set -ex \
         make -j "$(nproc)" &&\
         make install &&\
 	ldconfig &&\
-        rm -rf /tmp
+        cd .. &&\
+        rm -rf /tmp &&\
+        rm -rf Python-$PYTHON_VERSION
 
 ENV PYTHON_PIP_VERSION 19.0.3
 
 RUN set -ex; \
 	mkdir -p /tmp &&\
 	wget -O /tmp/get-pip.py 'https://bootstrap.pypa.io/get-pip.py' &&\
-	python /tmp/get-pip.py \
+	python3 /tmp/get-pip.py \
 		--disable-pip-version-check \
 		--no-cache-dir \
 		"pip==$PYTHON_PIP_VERSION" \
 	&&\
 	rm -rf /tmp
 
-CMD ["python3"]
+CMD ["python"]
 .
 ..
 ...
