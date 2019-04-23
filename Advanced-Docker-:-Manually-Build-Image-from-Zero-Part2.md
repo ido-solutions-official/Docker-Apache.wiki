@@ -1,5 +1,69 @@
 ## Continue from : [Part 1](https://github.com/ido-solutions-official/Docker-Apache/wiki/Advanced-Docker-:-Manually-Build-Image-from-Zero-Part1)
 
-# Part2 : Add packages from sources
-First, we need to install essential package like `wget` or `curl`.
- 
+# Part2 : Add Python to Debian from source
+
+**step 2.1** : add `wget` on our Debian
+
+edit our `Dockerfile` by adding essential packages as followings
+
+```
+FROM debian:stretch
+RUN apt-get update &&\ 
+    apt-get install -y locales &&\
+    rm -rf /var/lib/apt/lists/* &&\
+    localedef -i en_US -c -f UTF-8 -A /usr/share/locale/locale.alias en_US.UTF-8
+ENV LANG en_US.utf8
+
+# install essential pakages
+RUN apt-get install -y -qq --no-install-recommends --fix-missing \
+	    wget tk-dev
+.
+..
+...
+```
+
+**step 2.2** : get Python from [www.python.org/](www.python.org/)
+
+edit our `Dockerfile` as following;
+```
+.
+..
+...
+ENV PYTHON_VERSION 3.6.8
+RUN set -ex \
+        mkdir -p /tmp &&\
+        wget -O /tmp/python.tar.gz "https://www.python.org/ftp/python/${PYTHON_VERSION%%[a-z]*}/Python-$PYTHON_VERSION.tar.gz" &&\
+        tar -xJC /tmp --strip-components=1 -f python.tar.gz &&\
+        rm /tmp/python.tar.gz &&\
+        cd /tmp &&\
+        gnuArch="$(dpkg-architecture --query DEB_BUILD_GNU_TYPE)"
+        ./configure \
+		--build="$gnuArch" \
+		--enable-loadable-sqlite-extensions \
+		--enable-shared \
+		--with-system-expat \
+		--with-system-ffi \
+		--without-ensurepip \
+        &&\
+        make -j "$(nproc)" &&\
+        make install &&\
+	ldconfig &&\
+        rm -rf /tmp
+
+ENV PYTHON_PIP_VERSION 19.0.3
+
+RUN set -ex; \
+	mkdir -p /tmp &&\
+	wget -O /tmp/get-pip.py 'https://bootstrap.pypa.io/get-pip.py' &&\
+	python /tmp/get-pip.py \
+		--disable-pip-version-check \
+		--no-cache-dir \
+		"pip==$PYTHON_PIP_VERSION" \
+	&&\
+	rm -rf /tmp
+
+CMD ["python3"]
+.
+..
+...
+```
