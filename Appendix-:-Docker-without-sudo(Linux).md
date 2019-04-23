@@ -19,7 +19,7 @@ Finally either do
 newgrp docker
 ``` 
 
-or log out/in to activate the changes to groups.
+or `restart` your computer to activate the changes to groups.
 
 
 ***
