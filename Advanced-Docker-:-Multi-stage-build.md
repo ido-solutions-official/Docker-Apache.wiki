@@ -5,8 +5,17 @@ Fortunately, we could combined modules/packages from multiple images into one im
 > Multi-stage builds are a new feature requiring **Docker 17.05 or higher** on the daemon and client. Multistage builds are useful to anyone who has struggled to optimize Dockerfiles while keeping them easy to read and maintain.
 read more : [docker official](https://docs.docker.com/develop/develop-images/multistage-build/)
 
-# Example : Build Debian + Python + Apache images
+# Example : Build (Debian + Python + Apache) images
 
-`docker exec -it <container name> <command>`
+## Part1 : start from Python - Why? because it is easy.
+**Step 1.1** : Create project folder with `Dockerfile`
+**Step 1.2** : import Python images;
 
-`docker-compose run <container name> <command>.` 
+on Editor, `Dockerfile`, write
+```
+FROM python:3.6.8
+CMD [ "python"] 
+```
+try build and run this docker image.
+## Review on part1
+We successfully run Python image, yet how do we use it?
