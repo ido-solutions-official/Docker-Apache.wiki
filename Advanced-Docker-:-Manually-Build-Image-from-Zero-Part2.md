@@ -36,7 +36,7 @@ RUN set -ex \
         tar -xJC /tmp --strip-components=1 -f python.tar.gz &&\
         rm /tmp/python.tar.gz &&\
         cd /tmp &&\
-        gnuArch="$(dpkg-architecture --query DEB_BUILD_GNU_TYPE)"
+        gnuArch="$(dpkg-architecture --query DEB_BUILD_GNU_TYPE)" &&\
         ./configure \
 		--build="$gnuArch" \
 		--enable-loadable-sqlite-extensions \
