@@ -16,7 +16,7 @@ ENV LANG en_US.utf8
 
 # install essential pakages
 RUN apt-get install -y -qq --no-install-recommends --fix-missing \
-	    wget tk-dev
+	    wget tk-dev;
 .
 ..
 ...
