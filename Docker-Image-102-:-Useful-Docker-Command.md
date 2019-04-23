@@ -142,3 +142,7 @@ To remove Image, Simply Type `sudo docker rmi [REPOSITORY or IMAGE ID]` i.e.
 ```
 sudo docker rmi my-apache2
 ```
+To remove all Image
+```
+docker rmi $(docker images -a -q)
+```
