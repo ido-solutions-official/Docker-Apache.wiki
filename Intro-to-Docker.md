@@ -9,7 +9,7 @@ _figure 1 Compare Docker Container with Virtual Machine_
 # What is inside Docker ?
 
 ![Docker arch](https://docs.docker.com/engine/images/architecture.svg)
-_figure 2 : One Docker Architecture. We could see that Containers and Images actually running under Docker Daemon, not under Local machine._
+_figure 2 : Docker Architecture Unit. We could see that Containers and Images actually running under Docker Daemon, not under Local machine._
 
 Docker Architecture is Server-Client like;
 * Server : DOCKER_HOST = (Containers + Images) running under Docker Daemon
