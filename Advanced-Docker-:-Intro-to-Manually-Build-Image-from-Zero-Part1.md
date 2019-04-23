@@ -2,7 +2,7 @@
 
 Since Docker Deamon was hosted on Linux, The fundamental of every Image will be builded from Linux. Two most popular Linux Image were [Alphine](https://hub.docker.com/_/alpine) and [Debian](https://hub.docker.com/_/debian)
 
-**Remark** : From now on, this guide would ommit sudo. Read instructions here 
+**Remark** : From now on, this guide would ommit sudo. Read more on [Docker withour sudo](https://github.com/ido-solutions-official/Docker-Apache/wiki/Appendix-:-Docker-without-sudo)
 ## Step1.1 : Start from Linux
 Create project folder with `Dockerfile`
 ```
@@ -23,17 +23,15 @@ cd into the folder, then try building and running this image.
 on Terminal,
 ```
 cd project
-sudo docker build -t deb .
-sudo docker run -dit --name myapp deb
+docker build -t deb .
+docker run -dit --name myapp deb
 ```
 Eventually, we would get Image of **Debian 9** running on in Container named **myapp**.
 
 Remember, [Docker Container and Image run on Docker Daemon not Local machine](https://github.com/ido-solutions-official/Docker-Apache/wiki/Intro-to-Docker#what-is-inside-docker-)
 
-After building and running Python images from above example part1, for example, we will get;
+After building and running Debian Images from above example, we will get;
 ```
-REPOSITORY          TAG                 IMAGE ID            CREATED             SIZE
-python              latest              c750bf235897        About an hour ago   924MB
 ```
 then running in Container `myapp` we will get;
 ```
