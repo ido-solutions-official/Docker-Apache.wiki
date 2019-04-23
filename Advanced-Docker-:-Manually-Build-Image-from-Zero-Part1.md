@@ -6,8 +6,8 @@ Since Docker Deamon was hosted on Linux, The fundamental of every Image will be 
 
 **Remark** : From now on, this guide would ommit sudo. Read more on [Docker withour sudo](https://github.com/ido-solutions-official/Docker-Apache/wiki/Appendix-:-Docker-without-sudo)
 
-## Step1.1 : Start from Linux
-Create project folder with `Dockerfile`
+## Start from Linux
+**Step 1.1** : Create project folder with `Dockerfile`
 ```
 project
 |_ Dockerfile
@@ -21,7 +21,7 @@ RUN apt-get update &&\
     localedef -i en_US -c -f UTF-8 -A /usr/share/locale/locale.alias en_US.UTF-8
 ENV LANG en_US.utf8
 ```
-cd into the folder, then try building and running this image.
+**Step 1.2** : cd into the folder, then try building and running this image.
 
 on Terminal,
 ```
@@ -45,6 +45,8 @@ CONTAINER ID        IMAGE               COMMAND             CREATED             
 ebfbe48b80d3        deb                 "bash"              About a minute ago   Up About a minute                       myapp
 ```
 
+**Step 1.3** : get access to Container
+
 on Terminal, try running this command
 
 ```
@@ -57,7 +59,7 @@ and we will gain access to the Container
 root@ebfbe48b80d3:/#
 ```
 
-try checking Linux version
+**Step 1.4** : try checking Linux version
 ```
 root@ebfbe48b80d3:/usr/local# cat /etc/os-release
 PRETTY_NAME="Debian GNU/Linux 9 (stretch)"
