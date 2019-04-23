@@ -1,36 +1,31 @@
-Most of the time, our App need to be builded from multiple modules, but we rarely find Image that satisfied our need.
+# Part 1 :Let's Build [Debian + Python + Apache] Image
 
-Fortunately, we could combined modules from the same architecture Images into one Image with multi-stage build.
+Since Docker Deamon was hosted on Linux, The fundamental of every Image will be builded from Linux. Two most popular Linux Image were [Alphine](https://hub.docker.com/_/alpine) and [Debian](https://hub.docker.com/_/debian)
 
-> Multi-stage builds are a new feature requiring **Docker 17.05 or higher** on the daemon and client. Multistage builds are useful to anyone who has struggled to optimize Dockerfiles while keeping them easy to read and maintain.
-
-read more : [docker official](https://docs.docker.com/develop/develop-images/multistage-build/)
-
-# Example : Build (Debian + Python + Apache) Images
-
-# Part1 : Start from Python 3.6.8
-**Step 1.1** : Create project folder with `Dockerfile`
+## Step1.1 : Start from Linux
+Create project folder with `Dockerfile`
 ```
 project
 |_ Dockerfile
 ```
-
-**Step 1.2** : import Python images;
-
-on Editor, `Dockerfile`, write
+on Editor within `Dockerfile`, Let's imprrt Debian 9 (Stretch);
 ```
-FROM python:3.6.8
-CMD [ "python"] 
+FROM debian:stretch
+RUN apt-get update &&\ 
+    apt-get install -y locales &&\
+    rm -rf /var/lib/apt/lists/* &&\
+    localedef -i en_US -c -f UTF-8 -A /usr/share/locale/locale.alias en_US.UTF-8
+ENV LANG en_US.utf8
 ```
 cd into the folder, then try building and running this image.
 
 on Terminal,
 ```
 cd project
-sudo docker build -t python .
-sudo docker run -dit --name myapp python
+sudo docker build -t deb .
+sudo docker run -dit --name myapp deb
 ```
-Eventually, we would get Image of **Python 3.6.8** running on **Debian** in Container.
+Eventually, we would get Image of **Debian 9** running on in Container named **myapp**.
 
 Remember, [Docker Container and Image run on Docker Daemon not Local machine](https://github.com/ido-solutions-official/Docker-Apache/wiki/Intro-to-Docker#what-is-inside-docker-)
 
