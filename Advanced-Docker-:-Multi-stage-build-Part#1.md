@@ -30,9 +30,3 @@ cd project
 sudo docker build -t python .
 sudo docker run -dit --name myapp python
 ```
-## Review on part1
-If we try to check Python version in Terminal, it will only display Python installed on our computer. Where is our Python images then ?
-```
-ido@ido-ubuntu:~$ python3 --version
-Python 3.6.7
-```
