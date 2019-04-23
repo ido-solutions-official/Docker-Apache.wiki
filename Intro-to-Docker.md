@@ -2,6 +2,7 @@
 Compared to Virtual Machine(VM).
 * Docker run on-top of one Host Operating system, Linux, resulting in smaller architecture. If the system was not Linux, it will run on Virtual Linux instead.
 * Docker let Admin easily maneuver each Apps in Containerized Applications instead of using Hipervisor.
+* Docker introduced the concept of Container and Image
 
 ![Docker vs VM](https://www.docker.com/sites/default/files/d8/2018-11/docker-containerized-and-vm-transparent-bg.png)
 _figure 1 Compare Docker Container with Virtual Machine_
@@ -9,7 +10,7 @@ _figure 1 Compare Docker Container with Virtual Machine_
 # What is inside Docker ?
 
 ![Docker arch](https://docs.docker.com/engine/images/architecture.svg)
-_figure 2 : Docker Architecture Unit. We could see that Containers and Images actually running under Docker Daemon, not under Local machine._
+_figure 2 : Docker Architecture Unit. We could see that Containers and Images are actually running under Docker Daemon, not under Local machine._
 
 Docker Architecture is Server-Client like;
 * Server : DOCKER_HOST = (Containers + Images) running under Docker Daemon
