@@ -55,6 +55,7 @@ RUN set -ex \
 
 ENV PYTHON_PIP_VERSION 19.0.3
 
+# install pip
 RUN set -ex; \
 	mkdir -p /tmp &&\
 	wget -O /tmp/get-pip.py 'https://bootstrap.pypa.io/get-pip.py' &&\
