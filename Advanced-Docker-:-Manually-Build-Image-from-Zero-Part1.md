@@ -71,7 +71,7 @@ HOME_URL="https://www.debian.org/"
 SUPPORT_URL="https://www.debian.org/support"
 BUG_REPORT_URL="https://bugs.debian.org/"
 ```
-However, our Debian still lacks certian packages i.e. wget
+However, our Debian still lacks essential packages i.e. `wget`
 ```
 root@ebfbe48b80d3:/usr/local/bin# wget
 bash: wget: command not found
