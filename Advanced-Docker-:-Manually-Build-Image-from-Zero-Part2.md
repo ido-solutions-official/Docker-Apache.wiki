@@ -74,4 +74,4 @@ CMD ["python"]
 
 Eventually, We would get Python on Container
 
-NEXT : Part 3
+NEXT : [Part 3](https://github.com/ido-solutions-official/Docker-Apache/wiki/Advanced-Docker-:-Manually-Build-Image-from-Zero-Part3)
