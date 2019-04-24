@@ -58,6 +58,7 @@ ENTRYPOINT ["httpd", "-D", "FOREGROUND", "-e", "info"]
 ...
 ```
 **Step3.2** Prepare `index.html`
+
 inside `project` folder, create simple `index.html` i.e.
 ```
 <!DOCTYPE html>
