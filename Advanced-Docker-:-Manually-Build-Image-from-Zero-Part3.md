@@ -1,4 +1,4 @@
-Continue from : Part2
+## Continue from : [Part2](https://github.com/ido-solutions-official/Docker-Apache/wiki/Advanced-Docker-:-Manually-Build-Image-from-Zero-Part2)
 
 # Part 3 Install Apache Webserver 
 
