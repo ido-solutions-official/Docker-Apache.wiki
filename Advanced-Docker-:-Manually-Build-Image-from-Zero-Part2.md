@@ -2,7 +2,7 @@
 
 # Part2 : Add Python to Debian from source
 
-**step 2.1** : add `wget` on our Debian
+**step 2.1** : add essential packages on our Debian
 
 edit our `Dockerfile` by adding essential packages as followings
 
