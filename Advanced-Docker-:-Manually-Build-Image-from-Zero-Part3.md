@@ -10,5 +10,73 @@ on Editor, open `Dockerfile`, then add these lines
 .
 ..
 ...
-This is a book
+# add Apache Webserver
+ENV HTTPD_PREFIX /usr/local/apache2
+ENV HTTPD_VERSION 2.4.39
+ENV PATH $HTTPD_PREFIX/bin:$PATH
+
+RUN set -ex; \
+        rm -rf /var/lib/apt/lists/* &&\
+        mkdir -p /tmp &&\
+        wget -O /tmp/httpd.tar.gz https://www-eu.apache.org/dist//httpd/httpd-$HTTPD_VERSION.tar.gz &&\
+        tar -zxvf /tmp/httpd.tar.gz &&\
+        rm /tmp/httpd.tar.gz &&\
+        cd httpd-$HTTPD_VERSION &&\
+        gnuArch="$(dpkg-architecture --query DEB_BUILD_GNU_TYPE)" &&\
+        ./configure \
+	    --build="$gnuArch" \
+	    --prefix="$HTTPD_PREFIX" \
+	    --enable-mods-shared=reallyall \
+	    --enable-mpms-shared=all \
+            --enable-ldap=shared \
+            --enable-lua=shared \
+            --with-port=80 \
+        &&\
+        make -j "$(nproc)" &&\
+        make install &&\
+        cd .. &&\
+        rm -rf /tmp &&\
+        rm -rf httpd-$HTTPD_VERSION &&\
+	sed -ri \
+		-e 's!^(\s*CustomLog)\s+\S+!\1 /proc/self/fd/1!g' \
+		-e 's!^(\s*ErrorLog)\s+\S+!\1 /proc/self/fd/2!g' \
+		-e 's!^(\s*TransferLog)\s+\S+!\1 /proc/self/fd/1!g' \
+		"$HTTPD_PREFIX/conf/httpd.conf" \
+		"$HTTPD_PREFIX/conf/extra/httpd-ssl.conf" \
+	&&\
+        httpd -v;
+
+EXPOSE 80
+
+# copy files from Local machine into Containe
+COPY ./index.html /usr/local/apache2/htdocs/
+
+#Start server when run Container
+ENTRYPOINT ["httpd", "-D", "FOREGROUND", "-e", "info"]
+.
+..
+...
 ```
+**Step3.2** Prepare `index.html`
+```
+<!DOCTYPE html>
+<html>
+<head>
+  <title>This is running by Apache</title>
+</head>
+<body>
+Hello World!! served by Apache
+</body>
+</html>
+```
+
+Eventually, our folder will structured like this
+
+```
+project
+|_Dockerfile
+|_index.html
+
+```
+
+Part 4
