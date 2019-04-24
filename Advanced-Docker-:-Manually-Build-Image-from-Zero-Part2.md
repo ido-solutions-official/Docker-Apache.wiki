@@ -65,13 +65,11 @@ RUN set -ex; \
 		"pip==$PYTHON_PIP_VERSION" \
 	&&\
 	rm -rf /tmp
-
-CMD ["python"]
 .
 ..
 ...
 ```
 
-Eventually, We would get Python on Container
+Recap : Now we have Debian with Python+pip installed
 
 NEXT : [Part 3](https://github.com/ido-solutions-official/Docker-Apache/wiki/Advanced-Docker-:-Manually-Build-Image-from-Zero-Part3)
