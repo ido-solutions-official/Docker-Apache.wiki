@@ -70,3 +70,7 @@ CMD ["python"]
 ..
 ...
 ```
+
+Eventually, We would get Python on Container
+
+NEXT : Part 3
