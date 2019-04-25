@@ -72,4 +72,4 @@ RUN set -ex; \
 
 Now we have Debian with Python+pip installed.
 
-NEXT : [Part 3](https://github.com/ido-solutions-official/Docker-Apache/wiki/Advanced-Docker-:-Manually-Build-Image-from-Zero-Part3)
+## NEXT : [Part 3](https://github.com/ido-solutions-official/Docker-Apache/wiki/Advanced-Docker-:-Manually-Build-Image-from-Zero-Part3)
