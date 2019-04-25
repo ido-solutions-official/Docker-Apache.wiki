@@ -4,7 +4,7 @@
 
 Since Docker Deamon was hosted on Linux, The fundamental of every Image will be builded from Linux. Two most popular Linux Image were [Alphine](https://hub.docker.com/_/alpine) and [Debian](https://hub.docker.com/_/debian)
 
-**Remark** : From now on, this guide would ommit sudo. Read more on [Docker withour sudo](https://github.com/ido-solutions-official/Docker-Apache/wiki/Appendix-:-Docker-without-sudo)
+**Remark** : From now on, this guide would omit sudo. Read more on [Docker withour sudo](https://github.com/ido-solutions-official/Docker-Apache/wiki/Appendix-:-Docker-without-sudo)
 
 ## Start from Linux
 **Step 1.1** : Create project folder with `Dockerfile`
