@@ -165,7 +165,7 @@ To go even further beyond on Web App, we could use the same procedure to add mor
 
 Before we finished, All files in the tutorial is located here.
 
-And we are happy that you reach the end of journey with us
+Thank you. We are happy that you reach the end of this journey with us
 
 Best Regards
 iDO
