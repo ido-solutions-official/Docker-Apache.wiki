@@ -85,14 +85,25 @@ We have got everthing in our hands now. Try building and running our Image,
 
 On Terminal;
 ```
-docker build -t img1 .
-docker run -dit --name Debian-Python-Apache -p 127.0.0.1:8080:80 img1
+docker build -t ver1 .
+docker run -dit --name Debian-Python-Apache -p 127.0.0.1:8080:80 ver1
 ```
-Open a browser e.g. Chrome on the computer, we would see Apache Webserver flawlessly running at `127.0.0.1:8080`. Or If we have `curl`, we could try running
+Open a browser e.g. Chrome on the computer, we would see Apache Webserver flawlessly running at `127.0.0.1:8080` or `llocalhost:8080`. If we have `curl` installed, we could try running
 ```
 curl -I 127.0.0.1:8080
 ```
-to verify and get response from Apache Webserver on Docker.
+to verify and get response from Apache Webserver on Docker like this
+
+```
+HTTP/1.1 200 OK
+Date: Thu, 25 Apr 2019 04:37:28 GMT
+Server: Apache/2.4.39 (Unix)
+Last-Modified: Wed, 24 Apr 2019 10:29:52 GMT
+ETag: "69-587442e8be800"
+Accept-Ranges: bytes
+Content-Length: 105
+Content-Type: text/html
+```
 
 Let's go a bit further in the next part, we would install `Flask`, a Python package, and `mod_wsgi`, a package helping Python running on Apache.
 
