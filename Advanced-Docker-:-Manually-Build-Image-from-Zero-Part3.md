@@ -105,6 +105,6 @@ Content-Length: 105
 Content-Type: text/html
 ```
 
-Let's go a bit further in the next part, we would install `Flask`, a Python package, and `mod_wsgi`, a package helping Python running on Apache.
+Let's go a bit further in the next part. we would build Python Web App by installing `Flask`, a Python package, and `mod_wsgi`, a package helped Python running on Apache.
 
 Part 4
