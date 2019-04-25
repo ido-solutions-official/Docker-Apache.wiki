@@ -59,7 +59,9 @@ and we will gain access to the Container
 root@ebfbe48b80d3:/#
 ```
 
-**Step 1.4** : try checking Linux version
+**Step 1.4** : try checking Linux version by running `cat /etc/os-release`
+
+On Terminal,
 ```
 root@ebfbe48b80d3:/usr/local# cat /etc/os-release
 PRETTY_NAME="Debian GNU/Linux 9 (stretch)"
