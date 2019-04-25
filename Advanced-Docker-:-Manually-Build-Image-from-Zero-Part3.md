@@ -78,7 +78,6 @@ Eventually, our folder will structured like this
 project
 |_Dockerfile
 |_index.html
-
 ```
 
 We have got everthing in our hands now. Try building and running our Image,
