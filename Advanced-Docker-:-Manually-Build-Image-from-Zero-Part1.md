@@ -80,4 +80,4 @@ bash: wget: command not found
 ```
 We have to manually install other packages by ourselves. Still, we will do it in `Dockerfile` in **Part2**
 
-NEXT : Part2
+NEXT :[Part 2](https://github.com/ido-solutions-official/Docker-Apache/wiki/Advanced-Docker-:-Manually-Build-Image-from-Zero-Part2)
