@@ -160,7 +160,21 @@ WSGIScriptAlias / /usr/local/python/app/wsgi.py
 ```
 with `wsgi.conf`, Apache will load `mod_wsgi.so` and look up for `wsgi.py` in `/usr/local/python/app/wsgi.py` instead of searching for static files in `/usr/local/apache2/htdocs`
 
-# Hooray ! We got our first home-brew Image
+# See the fruit of our work
+just `cd` into `project` folder then build this Image and run it;
+
+on Terminal, inside `project` folder, where `Dockerfile` is
+```
+docker build -t fin1 .
+docker run -dit --name con1 -p 127.0.0.1 fin1
+```
+go visit [http://localhost:8080](http://localhost:8080) or [http://127.0.0.1:8080](http://127.0.0.1:8080) to see our `Flask` app running.
+
+
+***
+
+
+# Epilogue : Hooray ! We got our first home-brew Image
 To go even further beyond on Web App, we could use the same procedure to add more packages such as Database, Crawler, or Security. That is up to you, folks 😁 😁 
 
 Before we finished, All files in the tutorial is located here.
