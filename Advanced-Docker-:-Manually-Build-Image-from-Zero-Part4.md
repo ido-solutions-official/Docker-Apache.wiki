@@ -168,7 +168,7 @@ on Terminal, inside `project` folder, where `Dockerfile` is
 docker build -t fin1 .
 docker run -dit --name con1 -p 127.0.0.1 fin1
 ```
-go visit [http://localhost:8080](http://localhost:8080) or [http://127.0.0.1:8080](http://127.0.0.1:8080) to see our `Flask` app running. Read more on how to play with Flask here(https://github.com/ido-solutions-official/flask-website)
+go visit [http://localhost:8080](http://localhost:8080) or [http://127.0.0.1:8080](http://127.0.0.1:8080) to see our `Flask` app running. [Read more on how to play with Flask here](https://github.com/ido-solutions-official/flask-website)
 
 
 ***
