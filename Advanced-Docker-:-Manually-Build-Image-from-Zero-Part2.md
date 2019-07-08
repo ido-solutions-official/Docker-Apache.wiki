@@ -17,7 +17,8 @@ ENV LANG en_US.utf8
 # install essential pakages
 RUN apt-get update &&\
     apt-get install -y -qq --no-install-recommends --fix-missing \
-	    wget tk-dev gcc make ca-certificates libssl-dev libpcre3 libpcre3-dev;
+	    build-essential wget tk-dev gcc make ca-certificates \
+            libssl-dev libpcre3 libpcre3-dev;
 .
 ..
 ...
