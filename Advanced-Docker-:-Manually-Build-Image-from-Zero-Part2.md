@@ -18,7 +18,8 @@ ENV LANG en_US.utf8
 RUN apt-get update &&\
     apt-get install -y -qq --no-install-recommends --fix-missing \
 	    build-essential wget tk-dev gcc make ca-certificates \
-            libssl-dev libpcre3 libpcre3-dev libapr1 libapr1-dev;
+            libssl-dev libpcre3 libpcre3-dev libapr1 libapr1-dev \
+            libaprutil1 libaprutil1-dev;
 .
 ..
 ...
