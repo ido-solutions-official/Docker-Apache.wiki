@@ -30,6 +30,8 @@ Apache should now start automatically when the server boots again.
 
 ***
 
+on path `/etc/apache2/sites-available`
+
 Let's enable the file with the a2ensite tool:
 
 `sudo a2ensite example.com.conf`
