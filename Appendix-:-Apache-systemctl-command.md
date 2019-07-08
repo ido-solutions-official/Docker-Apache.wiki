@@ -30,6 +30,29 @@ Apache should now start automatically when the server boots again.
 
 ***
 
+Let's enable the file with the a2ensite tool:
+
+`sudo a2ensite example.com.conf`
+
+Disable the default site defined in 000-default.conf:
+
+`sudo a2dissite 000-default.conf`
+
+Next, let's test for configuration errors:
+
+`sudo apache2ctl configtest`
+
+You should see the following output:
+
+Output
+
+`Syntax OK`
+
+Restart Apache to implement your changes:
+
+`sudo systemctl restart apache2`
+
+***
 
 Server Configuration
 `/etc/apache2`: The Apache configuration directory. All of the Apache configuration files reside here.
