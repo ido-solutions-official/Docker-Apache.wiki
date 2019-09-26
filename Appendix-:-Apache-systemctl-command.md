@@ -70,3 +70,8 @@ Server Configuration
 Server Logs
 `/var/log/apache2/access.log`: By default, every request to your web server is recorded in this log file unless Apache is configured to do otherwise.
 `/var/log/apache2/error.log`: By default, all errors are recorded in this file. The LogLevel directive in the Apache configuration specifies how much detail the error logs will contain.
+
+
+*** 
+Try checking logs on
+`/usr/local/apache2/logs`
