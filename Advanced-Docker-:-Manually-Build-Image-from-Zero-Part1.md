@@ -12,7 +12,7 @@ Since Docker Deamon was hosted on Linux, The fundamental of every Image will be 
 project
 |_ Dockerfile
 ```
-on Editor within `Dockerfile`, Let's imprrt Debian 9 (Stretch);
+on Editor within `Dockerfile`, Let's import Debian 9 (Stretch);
 ```
 FROM debian:stretch
 RUN apt-get update &&\ 
