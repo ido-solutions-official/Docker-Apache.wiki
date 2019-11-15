@@ -34,7 +34,8 @@ Eventually, we would get Image of **Debian 9** running on in Container named **m
 > Remember, [Docker Container and Image run on Docker Daemon not Local machine](https://github.com/ido-solutions-official/Docker-Apache/wiki/Intro-to-Docker#what-is-inside-docker-)
 
 After building and running Debian Images from above example, 
-try listing all images using `sudo docker ps` on terminal, 
+try listing all images using 
+```sudo docker ps```` 
 we will get Image details as following;
 ```
 REPOSITORY          TAG                 IMAGE ID            CREATED             SIZE
