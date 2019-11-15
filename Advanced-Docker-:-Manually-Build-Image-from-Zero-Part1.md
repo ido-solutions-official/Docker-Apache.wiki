@@ -35,8 +35,13 @@ Eventually, we would get Image of **Debian 9** running on in Container named **m
 
 After building and running Debian Images from above example, 
 try listing all images using 
-```sudo docker ps```` 
+
+```
+sudo docker ps
+```
+
 we will get Image details as following;
+
 ```
 REPOSITORY          TAG                 IMAGE ID            CREATED             SIZE
 deb                 latest              f2f428f70a69        48 seconds ago      117MB
