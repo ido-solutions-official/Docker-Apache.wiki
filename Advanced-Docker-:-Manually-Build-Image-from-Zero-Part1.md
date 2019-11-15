@@ -31,7 +31,7 @@ docker run -dit --name myapp deb
 ```
 Eventually, we would get Image of **Debian 9** running on in Container named **myapp**.
 
->> Remember, [Docker Container and Image run on Docker Daemon not Local machine](https://github.com/ido-solutions-official/Docker-Apache/wiki/Intro-to-Docker#what-is-inside-docker-)
+> Remember, [Docker Container and Image run on Docker Daemon not Local machine](https://github.com/ido-solutions-official/Docker-Apache/wiki/Intro-to-Docker#what-is-inside-docker-)
 
 After building and running Debian Images from above example, we will get Image;
 ```
