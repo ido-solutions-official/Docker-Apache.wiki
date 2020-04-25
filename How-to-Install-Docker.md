@@ -50,12 +50,12 @@ sudo apt-get update
 sudo apt-get install docker-ce docker-ce-cli containerd.io
 ```
 
-**Step#6** : Verify that you have docker installed
+**Step#6** : Verify docker have successfully installed
 ```
 sudo docker run hello-world
 ```
 
-and got response
+and got these response;
 
 ```
 Unable to find image 'hello-world:latest' locally
