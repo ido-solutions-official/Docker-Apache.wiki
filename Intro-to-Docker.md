@@ -1,6 +1,6 @@
 # What is Docker ?
 Compared to Virtual Machine(VM).
-* Docker run on-top of one Host Operating system, Linux, resulting in smaller architecture. If the system was not Linux, it will run on Virtual Linux instead.
+* Docker run on-top of one Host Operating system, resulting in smaller architecture.
 * Docker let Admin easily maneuver each Apps in Containerized Applications instead of using Hipervisor.
 * Docker introduced the concept of Container and Image
 * Still, Docker Container/Image is not like Virtual Machine. Window OS image could not run on Linux host since Linux host does not have .NET architecture.
