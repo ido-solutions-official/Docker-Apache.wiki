@@ -3,6 +3,8 @@ Compared to Virtual Machine(VM).
 * Docker run on-top of one Host Operating system, Linux, resulting in smaller architecture. If the system was not Linux, it will run on Virtual Linux instead.
 * Docker let Admin easily maneuver each Apps in Containerized Applications instead of using Hipervisor.
 * Docker introduced the concept of Container and Image
+* Still, Docker Container/Image is not like Virtual Machine. Window OS image could not run on Linux host since Linux host does not have .NET architecture.
+* In that case, we need to rely on Virtual Machine : [How to install virtual machine](https://github.com/ido-solutions-official/virtualbox_windowserver/wiki)
 
 ![Docker vs VM](https://www.docker.com/sites/default/files/d8/2018-11/docker-containerized-and-vm-transparent-bg.png)
 _figure 1 Compare Docker Container with Virtual Machine_
