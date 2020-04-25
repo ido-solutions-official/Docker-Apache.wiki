@@ -3,9 +3,9 @@
 ### Remarks
 This tutorial with cover docker Community Edition(CE). For docker Enterprise Edition(EE),please follow the official guide on [Docker Docs Enterprise Edition](https://docs.docker.com/ee/supported-platforms/)
 
-# Community Versions
-# Linux
-## Ubuntu 
+# Community Version
+## Linux
+### Ubuntu 
 * Os : Bionic 18.04 (LTS)
 * Arch : x86_64
 
@@ -86,10 +86,10 @@ Share images, automate workflows, and more with a free Docker ID:
 For more examples and ideas, visit:
  https://docs.docker.com/get-started/
 ```
-# Mac
+### Mac
 Just go grab official `.dmg` here : [MAC Offical Docker .dmg](https://docs.docker.com/v17.12/docker-for-mac/install/#what-to-know-before-you-install)
 
-# Window
+### Window
 Just go grab official `.exe` here : [Window Offical Docker .exe](https://docs.docker.com/v17.12/docker-for-windows/install/#download-docker-for-windows)
 
 # Enterprise Versions
