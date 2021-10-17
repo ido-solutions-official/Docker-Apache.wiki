@@ -62,6 +62,12 @@ sudo systemctl disable apparmor.service --now
 sudo service apparmor teardown
 ```
 Then We should be able to stop/kill Container now.
+
+on aws disable `docker-default` profile
+
+```
+aa-disable /etc/apparmor.d/docker-default
+```
 ***
 
 **#3 : Restart the Stopped Container**
